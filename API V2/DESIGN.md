@@ -10,11 +10,9 @@
 
 ## 1. Overview
 
-V2 is a security-hardened version of the Cultura Co. streetwear e-commerce API. It builds on the same core business logic as V1 — authentication, product browsing, and order placement — but adds a full layer of traditional security controls: IP-based rate limiting, account lockout, stronger input validation, behavioral anomaly detection, and security response headers. Every request in V2 produces richer behavioral signals, which is the foundation of the capstone research question:
+V2 is a security-hardened version of the Cultura Co. streetwear e-commerce API. It builds on the same core business logic as V1 — authentication, product browsing, and order placement — but adds a full layer of traditional security controls: IP-based rate limiting, account lockout, stronger input validation, behavioral anomaly detection, and security response headers. 
 
-> Does adding traditional security controls and richer behavioral features (V2) improve ML attack detection accuracy compared to V1?
 
-V2 is not just a more secure API — it is also a data collection instrument. The security controls shape the feature space in ways that make attacks measurably distinguishable from normal traffic, and the goal is to quantify how much that matters for a machine learning classifier.
 
 ---
 

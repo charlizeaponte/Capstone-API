@@ -13,7 +13,7 @@ Cultura Co. is a streetwear e-commerce REST API built in two versions to support
 - **V1** — Baseline API with core e-commerce functionality (auth, products, orders)
 - **V2** — Security-hardened version that adds IP rate limiting, account lockout, behavioral anomaly detection, and security response headers
 
-Both versions generate labeled traffic data via a traffic simulation module. That data is fed into three ML models to measure how much the added security controls improve automated attack detection.
+Both versions generate labeled traffic data via a traffic simulation module. That data is fed into three ML models to evaluate whether machine learning–based behavioral detection improves the identification of automated API abuse compared to traditional rule-based controls.
 
 ---
 
